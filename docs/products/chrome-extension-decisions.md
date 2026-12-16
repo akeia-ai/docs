@@ -27,7 +27,12 @@ Your organisation (or Akeia) should provide:
 | **Decisions API key** | Secret used as the `x-api-key` header on requests to the Decisions API. Treat it like a password. |
 | **Decisions API address** | The HTTPS **origin** of the API (scheme + host + port only), for example `https://decisions.example.customer.akeia.ai`. Do not include a path such as `/decisions` — the extension appends that. |
 
-You also need a supported version of Google Chrome and permission to install the extension (Chrome Web Store, enterprise force-install, or your organisation’s approved channel).
+You also need a supported version of Google Chrome and permission to install the extension. Akeia publishes **Akeia Decisions** on the Chrome Web Store as a **private** listing (UK); your organisation grants tester access or deploys via Chrome enterprise policy. Developers may use load-unpacked builds from source.
+
+| Channel | Notes |
+| --- | --- |
+| **Chrome Web Store** | Listing ID `jdjncalmhihijjgdioiganjjmaoclkef`, version **0.1.4** (published 16 Dec 2026). [Open in Chrome Web Store](https://chromewebstore.google.com/detail/jdjncalmhihijjgdioiganjjmaoclkef). |
+| **Enterprise** | Force-install / managed storage per your IT team’s Chrome policy. |
 
 Supported **publisher sites** are defined in the extension release (major UK and international news sites). Open a supported site in a normal tab after setup; the extension does not filter arbitrary domains.
 
